@@ -1,1 +1,2 @@
 
+适用于使用Sakurairo主题的Wordpress，仅在Wordpress6.8.5版本测试过
